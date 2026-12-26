@@ -1,0 +1,26 @@
+[project]
+name = "langchains"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["langchain",
+                "langchain-core",
+                "langchain-openai",
+                "openai",
+                "langchain-anthropic",
+                "langchain-google-genai",
+                "google-generativeai",
+                "langchain-huggingface",
+                "transformers",
+                "huggingface-hub",
+                "python-dotenv",
+                "numpy",
+                "scikit-learn"]
+
+[project.scripts]
+langchains = "langchains:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
